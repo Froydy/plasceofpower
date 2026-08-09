@@ -1,0 +1,541 @@
+{
+  "scheduleMain": {
+    "mon": [
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "16:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Петренко О.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональні",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:30",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "tue": [
+      {
+        "time": "08:00",
+        "name": "ЛФК",
+        "trainer": "Благородова Л.",
+        "tag": "lfk",
+        "abbr": "ЛФК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Базаров О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:30",
+        "name": "Функціональні",
+        "trainer": "Подорожнюк М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "12:00",
+        "name": "Функціональні",
+        "trainer": "Подорожнюк М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "17:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Потєхін С.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:00",
+        "name": "Функціональні",
+        "trainer": "Обіходенко Н.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "wed": [
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "16:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Петренко О.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональні",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:30",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "thu": [
+      {
+        "time": "08:00",
+        "name": "ЛФК",
+        "trainer": "Благородова Л.",
+        "tag": "lfk",
+        "abbr": "ЛФК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Базаров О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:30",
+        "name": "Функціональні",
+        "trainer": "Подорожнюк М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "12:00",
+        "name": "Функціональні",
+        "trainer": "Подорожнюк М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "17:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Потєхін С.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:00",
+        "name": "Функціональні",
+        "trainer": "Обіходенко Н.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "fri": [
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "16:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Петренко О.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональні",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:30",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "sat": [
+      {
+        "time": "08:00",
+        "name": "ЛФК",
+        "trainer": "Благородова Л.",
+        "tag": "lfk",
+        "abbr": "ЛФК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Обіходенко Н.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Потєхін С.",
+        "tag": "df",
+        "abbr": "ДФ"
+      }
+    ],
+    "sun": []
+  },
+  "scheduleSummer": {
+    "mon": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Подорожнюк М.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "tue": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "wed": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Подорожнюк М.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "thu": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "fri": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Подорожнюк М.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "sat": [
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "sun": [
+      {
+        "time": "11:00",
+        "name": "Функціональне",
+        "trainer": "Мельник",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ]
+  },
+  "trainers": {
+    "aleksandr": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Мельніченко Олександр",
+      "role": "Засновник, Старший тренер",
+      "experience": "25 років",
+      "specialization": "Один з найдосвідченіших фітнес тренерів України. Сертифікований тренер тренажерного залу ,групових програм , TRX і функціонального тренінгу. Провідний фітнес коуч України з викладання семінарів «Тренажерний зал», «Функціональний тренінг», «TRX». Розробник авторських методик з функціонального тренінгу. Олександр вклав весь свій колосальний досвід у створення ідеального тренувального простору",
+      "pricePersonal": "1200",
+      "priceGroup": "500",
+      "images": [
+        "./img/trainer-1767566979760.webp",
+        "./img/trainer-1767685335204.webp",
+        "./img/trainer-1768142155264.webp"
+      ],
+      "instagram": "@melnichenko_aleksandr_official",
+      "imagePosition": "center 35%"
+    },
+    "alina": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Колоколова Аліна",
+      "role": "Тренер",
+      "experience": "8+ років",
+      "specialization": "Сертифікований тренер тренажерного залу ,TRX і функціонального тренінгу",
+      "pricePersonal": "800",
+      "images": [
+        "./img/imgi_7_4.webp"
+      ],
+      "instagram": "@alishaa.ssfit",
+      "imagePosition": "center 20%"
+    },
+    "kateryna": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Лефі Катерина",
+      "role": "Тренер",
+      "experience": "9 років",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм, TRX і функціонального тренінгу",
+      "pricePersonal": "800",
+      "priceGroup": "400",
+      "images": [
+        "./img/imgi_8_5.webp"
+      ],
+      "instagram": "@kate.sport.fitness",
+      "imagePosition": "center 17%"
+    },
+    "marina": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Подорожнюк Марина",
+      "role": "Тренер",
+      "experience": "5 років",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм , TRX і функціонального тренінгу Досвід роботи. Освіта: Вища профільна освіта.ПНПУ ім.Ушинського. Спеціальність — фізична культура та спорт",
+      "pricePersonal": "1000",
+      "priceGroup": "450",
+      "images": [
+        "./img/imgi_9_6.webp"
+      ],
+      "instagram": "@marina_zv2104",
+      "imagePosition": "center 20%"
+    },
+    "mariia": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Ніколенко Марія",
+      "role": "Тренер",
+      "experience": "7 років",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм, TRX і функціонального тренінгу",
+      "pricePersonal": "700",
+      "priceGroup": "350",
+      "images": [
+        "./img/imgi_10_7.webp"
+      ],
+      "instagram": "@mariia.nikolenko",
+      "imagePosition": "center 24%"
+    },
+    "liudmyla": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Білоградова Людмила",
+      "role": "Тренер",
+      "experience": "16 років",
+      "specialization": "Спеціалізація:Тренер реабілітолог, ерготерапевт, інструктор ЛФК, кінезіолог. Освіта: Херсонський базовий медичний коледж. Заклад вищої освіти «Відкритий міжнародний університет розвитку людини «Україна»",
+      "pricePersonal": "1000",
+      "priceGroup": "400",
+      "images": [
+        "./img/imgi_11_8.webp"
+      ],
+      "instagram": "@white.Luda",
+      "imagePosition": "center 20%"
+    },
+    "oleksandr-p": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Петренко Олександр",
+      "role": "Тренер",
+      "experience": "4 роки",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм, TRX і функціонального тренінгу . Дитячий фітнес",
+      "pricePersonal": "700",
+      "priceGroup": "200",
+      "images": [
+        "./img/imgi_12_10.webp"
+      ],
+      "instagram": "@aleksandr_duh",
+      "imagePosition": "center 25%"
+    },
+    "sergiy": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Потєхін Сергій",
+      "role": "Тренер",
+      "experience": "1 рік",
+      "specialization": "Сертифікований тренер з TRX, групових програм та функціонального тренінгу. Тренер 2 категорії з боксу. Дитячий фітнес. Освіта: ПНПУ ім.Ушинського. Фізична культура і спорт",
+      "pricePersonal": "600",
+      "priceGroup": "200",
+      "images": [
+        "./img/imgi_13_trainer-1767618442223.webp"
+      ],
+      "instagram": "@sergeyp.07",
+      "imagePosition": "center 10%"
+    },
+    "nelia": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Обіходенко Неля",
+      "role": "Тренер",
+      "experience": "15 років",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм, TRX і функціонального тренінгу. Освіта: університет їм.К.Д.Ушинського (Викладач візичного виховання) Переможець європейських турнірів у категорії MASTERS ITALIAN BOX BATTLE, EUROPEAN MASTERS THROWDOWN, срібний призер BERLIN THROWDOWN",
+      "pricePersonal": "1000",
+      "priceGroup": "400",
+      "images": [
+        "./img/imgi_14_trainer-1767684509111.webp"
+      ],
+      "instagram": "@nelia_obikhodenko",
+      "imagePosition": "center 20%"
+    },
+    "amaliia": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Абдул Амалія",
+      "role": "Тренер",
+      "experience": "2 роки",
+      "specialization": "Сертифікований тренер тренажерного залу ,TRX і функціонального тренінгу",
+      "pricePersonal": "700",
+      "images": [
+        "./img/imgi_15_trainer-1767689798836.webp"
+      ],
+      "instagram": "@amaliia_a09",
+      "imagePosition": "center 10%"
+    },
+    "diana": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Боговіна Діана",
+      "role": "Тренер",
+      "experience": "4 роки",
+      "specialization": "Сертифікований тренер тренажерного залу та функціонального тренінгу",
+      "pricePersonal": "700",
+      "images": [
+        "./img/imgi_16_trainer-1781703445319.webp"
+      ],
+      "instagram": "@fit.dina.od_",
+      "imagePosition": "center 5%"
+    }
+  },
+  "galleryMain": [],
+  "gallerySummer": [],
+  "pricing": []
+}

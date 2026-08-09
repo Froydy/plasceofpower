@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Place of Power | Fitness Club Odessa</title>
+  <meta name="description"
+    content="МІСЦЕ СИЛИ — сучасний фітнес-клуб з груповими тренуваннями, досвідченими тренерами та зручним розкладом. Функціональні тренування, TRX, йога, бокс та інше." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Oswald:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=16" />
+
+  <link rel="preload" as="image" href="./img/hero_main.webp" />
+</head>
+
+<body class="preload">
+
+  <!-- CURSOR GLOW -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo-wrap">
+        <a href="#hero" class="nav-logo">
+          <img src="./logo.png?v=3" alt="PLACE OF POWER" class="logo-img">
+        </a>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">Про нас</a></li>
+        <li><a href="#schedule" class="nav-link">Розклад</a></li>
+        <li><a href="#pricing" class="nav-link">Абонементи</a></li>
+        <li><a href="#trainers" class="nav-link">Тренери</a></li>
+        <li><a href="#gallery" class="nav-link">Галерея</a></li>
+        <li><a href="#contacts" class="nav-link">Контакти</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="summer.html" class="nav-social mobile-summer-icon" aria-label="Літній майданчик">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/place_of_power.odesa/" target="_blank" rel="noopener" class="nav-social"
+          aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+          </svg>
+        </a>
+        <a href="summer.html" class="nav-summer-btn">
+          <span class="summer-sun">☀</span> Літній майданчик
+        </a>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg" id="heroBg">
+      <div class="hero-vignette"></div>
+      <div class="hero-glow"></div>
+      <img src="./img/hero_main.webp" alt="Атмосфера спортзалу — зал з тренажерами та груповими заняттями"
+        class="hero-img" id="heroImg" / loading="lazy" decoding="async">
+      <canvas id="dustCanvas" class="hero-dust"></canvas>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge" id="heroBadge">Фітнес-клуб нового покоління</div>
+
+      <h1 class="hero-title" id="heroTitle">
+        <div class="title-line">МІСЦЕ</div>
+        <div class="title-line"><span class="hero-accent" data-text="ТВОЄЇ">ТВОЄЇ</span></div>
+        <div class="title-line">СИЛИ</div>
+      </h1>
+
+      <p class="hero-subtitle" id="heroSubtitle">
+        Функціональні тренування · Групові заняття · Спільнота
+      </p>
+
+
+      <div class="hero-actions" id="heroActions">
+        <a href="#schedule" class="btn btn-premium">Переглянути розклад <span class="btn-shine"></span></a>
+        <a href="#pricing" class="btn btn-glass">Обрати абонемент</a>
+      </div>
+    </div>
+
+    <div class="floating-card" id="floatingCard">
+      <div class="fc-header">
+        <span class="fc-dot"></span>
+        <span class="fc-title">Відкрито сьогодні</span>
+      </div>
+      <div class="fc-time" id="heroScheduleTime">08:00–22:00</div>
+      <div class="fc-divider"></div>
+      <div class="fc-rating" style="display: flex; align-items: center; gap: 0.4rem;">
+        <span>📍</span> <span class="fc-score" style="font-size: 1.05rem; margin-left: 0;">м. Одеса</span>
+      </div>
+      <div class="fc-desc">Люстдорфська дорога, 162 а</div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+
+    <div class="hero-ticker">
+      <div class="ticker-track ticker-modern">
+        <span>2 ТРЕНУВАЛЬНІ ЗАЛИ</span><span class="ticker-dot">•</span>
+        <span>35+ НАПРЯМКІВ</span><span class="ticker-dot">•</span>
+        <span>ПРОФЕСІЙНІ ТРЕНЕРИ</span><span class="ticker-dot">•</span>
+        <span>ФУНКЦІОНАЛЬНИЙ ТРЕНІНГ</span><span class="ticker-dot">•</span>
+        <span>CROSSFIT</span><span class="ticker-dot">•</span>
+        <span>HIIT</span><span class="ticker-dot">•</span>
+        <span>TRX</span><span class="ticker-dot">•</span>
+        <span>STRETCHING</span><span class="ticker-dot">•</span>
+        <!-- Duplicate for seamless scroll -->
+        <span>2 ТРЕНУВАЛЬНІ ЗАЛИ</span><span class="ticker-dot">•</span>
+        <span>35+ НАПРЯМКІВ</span><span class="ticker-dot">•</span>
+        <span>ПРОФЕСІЙНІ ТРЕНЕРИ</span><span class="ticker-dot">•</span>
+        <span>ФУНКЦІОНАЛЬНИЙ ТРЕНІНГ</span><span class="ticker-dot">•</span>
+        <span>CROSSFIT</span><span class="ticker-dot">•</span>
+        <span>HIIT</span><span class="ticker-dot">•</span>
+        <span>TRX</span><span class="ticker-dot">•</span>
+        <span>STRETCHING</span><span class="ticker-dot">•</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Про нас</span>
+        <h2 class="section-title">Наша історія</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image reveal-left">
+          <div class="about-img-wrapper">
+            <img src="./2.webp" class="about-photo" alt="Засновники клубу" / loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <p>
+            Клуб засновано у <strong>2023 році</strong> Мельніченко Олександром та Кучук В'ячеславом.
+          </p>
+          <p>
+            <strong>Мельніченко Олександр</strong> — найдосвідченіший фітнес тренер і менеджер в фітнес індустрії
+            України, який працює в цій сфері понад <strong>23 роки</strong>.
+          </p>
+
+          <div class="about-features-box">
+            <h4>800 м² фітнес простору:</h4>
+            <ul>
+              <li>Масштабний тренажерний зал з великим вибором тренажерів</li>
+              <li>Сучасна система кондиціювання і клімат-контролю</li>
+              <li>Стильний дизайн з великими панорамними вікнами</li>
+              <li>Професійна команда тренерів</li>
+              <li>Сучасний солярій та косметологія</li>
+            </ul>
+          </div>
+
+          <div class="about-quote">
+            "Головна перевага — найкращі групові тренування, аналогів яким в Одесі нема. Енергетика, драйв і
+            тренери-запальнички!"
+          </div>
+
+          <p class="about-welcome">
+            Чекаємо вас у Місці Сили! 💪
+          </p>
+
+          <a href="https://www.instagram.com/place_of_power.odesa/" target="_blank" rel="noopener"
+            class="btn btn-primary btn-block">Миттєвий запис в DIRECT</a>
+        </div>
+      </div>
+      <div class="stats-row reveal-fade">
+        <div class="stat-item reveal-scale" data-delay="0">
+          <span class="stat-num" data-count="12">0</span>
+          <span class="stat-label">Тренерів</span>
+        </div>
+        <div class="stat-item reveal-scale" data-delay="100">
+          <span class="stat-num" data-count="50">0</span>
+          <span class="stat-label">Занять на тиждень</span>
+        </div>
+        <div class="stat-item reveal-scale" data-delay="200">
+          <span class="stat-num" data-count="8">0</span>
+          <span class="stat-label">Видів тренувань</span>
+        </div>
+        <div class="stat-item reveal-scale" data-delay="300">
+          <span class="stat-num" data-count="500">0</span>
+          <span class="stat-label">Учасників клубу</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="schedule" id="schedule">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Розклад</span>
+        <h2 class="section-title">Знайди свій час</h2>
+      </div>
+      <div class="schedule-legend reveal-up" style="animation-delay: 100ms; margin-bottom: 1rem;">
+        <div class="legend-item fnk">
+          <span class="legend-badge">ФНК</span>
+          <span class="legend-desc">Функціональні</span>
+        </div>
+        <div class="legend-item df">
+          <span class="legend-badge">ДФ</span>
+          <span class="legend-desc">Дитячий фітнес</span>
+        </div>
+        <div class="legend-item lfk">
+          <span class="legend-badge">ЛФК</span>
+          <span class="legend-desc">Лікувальна фізкультура</span>
+        </div>
+      </div>
+      <div class="schedule-days reveal-up">
+        <button class="day-btn active" data-day="mon">Пн</button>
+        <button class="day-btn" data-day="tue">Вт</button>
+        <button class="day-btn" data-day="wed">Ср</button>
+        <button class="day-btn" data-day="thu">Чт</button>
+        <button class="day-btn" data-day="fri">Пт</button>
+        <button class="day-btn" data-day="sat">Сб</button>
+      </div>
+      <div class="schedule-grid" id="scheduleGrid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Абонементи</span>
+        <h2 class="section-title">Обери свій формат</h2>
+        <div class="pricing-gift-note"
+          style="margin-top: 1.5rem; padding: 0.75rem 1.25rem; display: inline-flex; align-items: center; gap: 0.75rem; background: var(--surface); border: 1px solid var(--accent); border-radius: var(--radius-sm); color: var(--text); font-size: 1.05rem; font-weight: 500; box-shadow: 0 4px 20px var(--accent-glow);">
+          <span style="font-size: 1.3rem;">🎁</span> 1 персональне тренування у подарунок до будь-якого абонемента!
+        </div>
+      </div>
+      <div class="pricing-grid" id="pricingGrid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINERS -->
+  <section class="trainers" id="trainers">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Тренери</span>
+        <h2 class="section-title">Команда професіоналів</h2>
+      </div>
+      <div class="trainers-grid" id="trainersGrid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Галерея</span>
+        <h2 class="section-title">Зал зсередини</h2>
+      </div>
+      <div class="gallery-filters reveal-up">
+        <button class="gal-btn active" data-cat="gym">Зал</button>
+        <button class="gal-btn" data-cat="group">Групові тренування</button>
+        <button class="gal-btn" data-cat="bar">Бар</button>
+        <button class="gal-btn" data-cat="sauna">Солярій</button>
+        <button class="gal-btn" data-cat="reception">Рецепція</button>
+      </div>
+      <div class="gallery-slider-wrap">
+        <button class="gallery-arrow gallery-prev" id="inlineGalPrev">&#8249;</button>
+        <button class="gallery-arrow gallery-next" id="inlineGalNext">&#8250;</button>
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- filled by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section class="videos" id="videos">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Відео</span>
+        <h2 class="section-title">Дивись як це було</h2>
+      </div>
+      <div class="video-slider reveal-up">
+        <div class="video-track" id="videoTrack">
+          <!-- PAGE 1 -->
+          <div class="video-slide" data-video="8WmyDGAREog">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/8WmyDGAREog/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Функціональне тренування</p>
+          </div>
+          <div class="video-slide" data-video="IVa0wVmSX3U">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/IVa0wVmSX3U/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Силове тренування</p>
+          </div>
+          <div class="video-slide" data-video="iEakvDkwdYU">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/iEakvDkwdYU/hqdefault.jpg" alt="Відео йога заняття" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Інтенсивний HIIT</p>
+          </div>
+          <div class="video-slide" data-video="tHJfxUKCyLY">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/tHJfxUKCyLY/hqdefault.jpg" alt="Відео бокс-тренування" /
+                loading="lazy" decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">TRX та розтяжка</p>
+          </div>
+          <div class="video-slide" data-video="1vYokk6fbO4">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/1vYokk6fbO4/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Тренування з гантелями</p>
+          </div>
+          <div class="video-slide" data-video="Qc9QR-D-fOE">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/Qc9QR-D-fOE/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Кардіо тренування</p>
+          </div>
+
+          <!-- PAGE 2 -->
+          <div class="video-slide" data-video="noamrxCsYlE">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/noamrxCsYlE/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Кругове тренування</p>
+          </div>
+          <div class="video-slide" data-video="h8nX4MCIPUI">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/h8nX4MCIPUI/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Групові заняття</p>
+          </div>
+          <div class="video-slide" data-video="c0UZVVVyv3Y">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/c0UZVVVyv3Y/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Техніка виконання</p>
+          </div>
+          <div class="video-slide" data-video="Q0a_88If4hA">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/Q0a_88If4hA/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Вправи на прес</p>
+          </div>
+
+          <!-- NEW VIDEOS (PAGE 3 & 4) -->
+          <div class="video-slide" data-video="Mp1wjHt-KhM">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/Mp1wjHt-KhM/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Функціональні вправи</p>
+          </div>
+          <div class="video-slide" data-video="iEakvDkwdYU">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/iEakvDkwdYU/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Інтенсив</p>
+          </div>
+          <div class="video-slide" data-video="rHMAeBy7qpI">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/rHMAeBy7qpI/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Тренування з вагою</p>
+          </div>
+          <div class="video-slide" data-video="IVa0wVmSX3U">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/IVa0wVmSX3U/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Робота з вагою</p>
+          </div>
+          <div class="video-slide" data-video="tHJfxUKCyLY">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/tHJfxUKCyLY/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Динамічне тренування</p>
+          </div>
+          <div class="video-slide" data-video="vVTV8TIxATU">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/vVTV8TIxATU/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Кроссфіт</p>
+          </div>
+          <div class="video-slide" data-video="2JkxnFnvacQ">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/2JkxnFnvacQ/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Тренування з гантелями</p>
+          </div>
+          <div class="video-slide" data-video="noamrxCsYlE">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/noamrxCsYlE/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Комплексні вправи</p>
+          </div>
+          <div class="video-slide" data-video="Qc9QR-D-fOE">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/Qc9QR-D-fOE/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Вправи на витривалість</p>
+          </div>
+          <div class="video-slide" data-video="21lSLnSjBc8">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/21lSLnSjBc8/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Кардіо</p>
+          </div>
+        </div>
+        <div class="video-controls">
+          <button class="vid-prev" id="vidPrev" aria-label="Попереднє відео">&#8592;</button>
+          <button class="vid-next" id="vidNext" aria-label="Наступне відео">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUMMER AREA -->
+  <section class="summer" id="summer">
+    <div class="summer-bg">
+      <img src="./img/main_summer.webp" alt="Літній майданчик для тренувань біля моря" / loading="lazy"
+        decoding="async">
+      <div class="summer-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="summer-content reveal-up">
+        <div class="summer-label">☀ Новинка</div>
+        <h2 class="summer-title">SUMMER FITNESS<br /><span>ЛІТНІЙ МАЙДАНЧИК</span><br /><em>BY THE SEA</em></h2>
+        <p class="summer-desc">Тренуйся на свіжому повітрі біля моря. Функціональні тренування, Barre, розтяжка та
+          дитячий фітнес — все це на нашому відкритому майданчику.</p>
+        <div class="summer-schedule-mini">
+          <div class="summer-day-block">
+            <span class="sm-days">Пн / Ср / Пт</span>
+            <span class="sm-times">08:00 · 09:00 · 10:00 · 18:00</span>
+          </div>
+          <div class="summer-day-block">
+            <span class="sm-days">Вт / Чт</span>
+            <span class="sm-times">08:00 · 09:00 · 17:00</span>
+          </div>
+          <div class="summer-day-block">
+            <span class="sm-days">Сб</span>
+            <span class="sm-times">09:00 · 10:00</span>
+          </div>
+          <div class="summer-day-block">
+            <span class="sm-days">Нд</span>
+            <span class="sm-times">11:00</span>
+          </div>
+        </div>
+        <a href="summer.html" class="btn btn-primary">Більше інформації</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section class="contacts" id="contacts">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Контакти</span>
+        <h2 class="section-title">Ми тут</h2>
+      </div>
+      <div class="contacts-grid">
+        <div class="contacts-info reveal-left">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Адреса</h4>
+              <p>м. Одеса, Люстдорфська дорога, 162 а</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Графік роботи</h4>
+              <p>Пн–Пт: 08:00 – 22:00</p>
+              <p>Сб: 08:00 – 19:00</p>
+              <p>Нд: 09:00 – 17:00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Телефон</h4>
+              <a href="tel:+380991234567">+38 (099) 123-45-67</a>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.instagram.com/place_of_power.odesa/" target="_blank" rel="noopener" class="social-btn"
+              aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@placeofpower" target="_blank" rel="noopener" class="social-btn"
+              aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.26 6.26 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.27 8.27 0 004.84 1.55V6.79a4.85 4.85 0 01-1.07-.1z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="contacts-map reveal-right">
+          <div class="map-placeholder">
+            <iframe
+              src="https://maps.google.com/maps?q=Одеса,+Люстдорфська+дорога,+162+а&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Карта розташування фітнес-клубу"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <img src="logo.png?v=3" alt="PLACE OF POWER" class="logo-img">
+        </div>
+        <nav class="footer-nav">
+          <a href="#about">Про нас</a>
+          <a href="#schedule">Розклад</a>
+          <a href="#pricing">Абонементи</a>
+          <a href="#trainers">Тренери</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#contacts">Контакти</a>
+        </nav>
+        <p class="footer-copy">© 2024 PLACE OF POWER. MADE IN ODESSA 🇺🇦</p>
+      </div>
+    </div>
+  </footer>
+  <!-- VIDEO PLAYER MODAL -->
+  <div class="lightbox-modal" id="videoModal">
+    <div class="lightbox-overlay" id="videoModalOverlay"></div>
+    <div class="lightbox-topbar" style="justify-content: flex-end;">
+      <button class="lightbox-close" id="videoModalClose" aria-label="Закрити">&times;</button>
+    </div>
+    <div class="lightbox-content" style="width: 90%; max-width: 1000px; margin: 0 auto; padding: 0;">
+      <div class="video-wrapper"
+        style="position: relative; padding-bottom: 56.25%; height: 0; width: 100%; overflow: hidden; border-radius: 12px; background: #000; box-shadow: 0 10px 40px rgba(0,0,0,0.5);">
+        <iframe id="youtubePlayer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal">
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+
+    <!-- Top bar: counter + close -->
+    <div class="lightbox-topbar">
+      <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+      <button class="lightbox-close" id="lightboxClose" aria-label="Закрити">&times;</button>
+    </div>
+
+    <!-- Main image area -->
+    <div class="lightbox-content">
+      <button class="lightbox-arrow lightbox-prev" id="lightboxPrev">&#8249;</button>
+      <div class="lightbox-img-wrap">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="" class="lightbox-img"
+          id="lightboxImg" loading="lazy" decoding="async">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+      <button class="lightbox-arrow lightbox-next" id="lightboxNext">&#8250;</button>
+    </div>
+
+    <!-- Thumbnail filmstrip -->
+    <div class="lightbox-filmstrip" id="lightboxFilmstrip">
+      <div class="lightbox-filmstrip-track" id="lightboxFilmstripTrack"></div>
+    </div>
+  </div>
+
+  <!-- TRAINER MODAL -->
+  <div class="modal" id="trainerModal">
+    <div class="modal-overlay" id="trainerModalOverlay"></div>
+    <div class="modal-content trainer-modal-content">
+      <button class="modal-close" id="trainerModalClose">&times;</button>
+      <div class="modal-body" id="trainerModalBody">
+        <!-- JS will inject content here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js?v=16" defer></script>
+
+</body>
+
+</html>

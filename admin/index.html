@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Панель керування - Місце Сили</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="admin.css?v=6">
+</head>
+
+<body>
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <div class="admin-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h2>Місце Сили</h2>
+        <p>Панель керування</p>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#trainers" class="nav-item active" data-target="trainers">Тренери</a>
+        <a href="#schedule-main" class="nav-item" data-target="schedule-main">Розклад — Головна</a>
+        <a href="#schedule-summer" class="nav-item" data-target="schedule-summer">Розклад — Літо</a>
+        <a href="#gallery-main" class="nav-item" data-target="gallery-main">Галерея — Головна</a>
+        <a href="#gallery-summer" class="nav-item" data-target="gallery-summer">Галерея — Літо</a>
+        <a href="#videos-main" class="nav-item" data-target="videos-main">Відео — Головна</a>
+        <a href="#videos-summer" class="nav-item" data-target="videos-summer">Відео — Літо</a>
+        <a href="#pricing" class="nav-item" data-target="pricing">Абонементи</a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="/" class="btn-back">← На сайт</a>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="top-bar">
+        <div class="top-bar-left">
+          <button class="mobile-toggle" id="mobileToggle" aria-label="Меню">
+            <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+          <h1 id="pageTitle">Огляд</h1>
+        </div>
+        <div id="statusMsg" class="status-msg"></div>
+        <button class="btn btn-primary" id="saveDataBtn">Зберегти всі зміни</button>
+      </header>
+
+      <div class="content-area">
+        <!-- TRAINERS -->
+        <section id="trainers" class="tab-pane active">
+          <div class="section-header" style="justify-content: flex-end;">
+            <button class="btn btn-secondary" onclick="openTrainerModal()">+ Додати тренера</button>
+          </div>
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Фото</th>
+                  <th>Ім'я</th>
+                  <th>Посада</th>
+                  <th>Дії</th>
+                </tr>
+              </thead>
+              <tbody id="trainersTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SCHEDULE MAIN -->
+        <section id="schedule-main" class="tab-pane">
+          
+          <div class="schedule-tabs" id="schedMainTabs">
+            <button class="sched-tab active" data-day="mon">Пн</button>
+            <button class="sched-tab" data-day="tue">Вт</button>
+            <button class="sched-tab" data-day="wed">Ср</button>
+            <button class="sched-tab" data-day="thu">Чт</button>
+            <button class="sched-tab" data-day="fri">Пт</button>
+            <button class="sched-tab" data-day="sat">Сб</button>
+            <button class="sched-tab" data-day="sun">Нд</button>
+          </div>
+          <div class="section-header" style="margin-top: 20px;">
+            <h3 id="schedMainDayTitle">Понеділок</h3>
+            <button class="btn btn-secondary" onclick="openScheduleModal('main')">+ Додати заняття</button>
+          </div>
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Час</th>
+                  <th>Назва</th>
+                  <th>Тренер</th>
+                  <th>Абревіатура</th>
+                  <th>Дії</th>
+                </tr>
+              </thead>
+              <tbody id="schedMainTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- SCHEDULE SUMMER -->
+        <section id="schedule-summer" class="tab-pane">
+          
+          <div class="schedule-tabs" id="schedSummerTabs">
+            <button class="sched-tab active" data-day="mon">Пн</button>
+            <button class="sched-tab" data-day="tue">Вт</button>
+            <button class="sched-tab" data-day="wed">Ср</button>
+            <button class="sched-tab" data-day="thu">Чт</button>
+            <button class="sched-tab" data-day="fri">Пт</button>
+            <button class="sched-tab" data-day="sat">Сб</button>
+            <button class="sched-tab" data-day="sun">Нд</button>
+          </div>
+          <div class="section-header" style="margin-top: 20px;">
+            <h3 id="schedSummerDayTitle">Понеділок</h3>
+            <button class="btn btn-secondary" onclick="openScheduleModal('summer')">+ Додати заняття</button>
+          </div>
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Час</th>
+                  <th>Назва</th>
+                  <th>Тренер</th>
+                  <th>Абревіатура</th>
+                  <th>Дії</th>
+                </tr>
+              </thead>
+              <tbody id="schedSummerTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- GALLERY MAIN -->
+        <section id="gallery-main" class="tab-pane">
+          
+          <div class="gallery-admin-filters" id="galMainFilters">
+            <button class="gal-filter active" onclick="setGalleryFilter('main', 'gym')">Тренажерний зал <span
+                class="count" id="countMainGym">0</span></button>
+            <button class="gal-filter" onclick="setGalleryFilter('main', 'group')">Групові тренування <span
+                class="count" id="countMainGroup">0</span></button>
+            <button class="gal-filter" onclick="setGalleryFilter('main', 'bar')">Бар <span class="count"
+                id="countMainBar">0</span></button>
+            <button class="gal-filter" onclick="setGalleryFilter('main', 'sauna')">Солярій <span class="count"
+                id="countMainSauna">0</span></button>
+            <button class="gal-filter" onclick="setGalleryFilter('main', 'reception')">Рецепція <span class="count"
+                id="countMainReception">0</span></button>
+          </div>
+          <div class="upload-zone" id="uploadZoneMain" ondragover="event.preventDefault()"
+            ondrop="handleDrop(event, 'main')" onclick="document.getElementById('fileMain').click()">
+            <input type="file" id="fileMain" multiple accept="image/*" style="display:none;"
+              onchange="handleFilesUpload(this.files, 'main')">
+            <div class="upload-icon">↑</div>
+            <p>Натисніть або перетягніть фото</p>
+            <small>Фото автоматично завантажаться в обрану категорію</small>
+          </div>
+          <div class="admin-gallery-grid" id="galMainGrid"></div>
+        </section>
+
+        <!-- GALLERY SUMMER -->
+        <section id="gallery-summer" class="tab-pane">
+          
+          <div class="gallery-admin-filters" id="galSummerFilters">
+            <button class="gal-filter active" onclick="setGalleryFilter('summer', 'gym')">Літній майданчик <span
+                class="count" id="countSummerGym">0</span></button>
+          </div>
+          <div class="upload-zone" id="uploadZoneSummer" ondragover="event.preventDefault()"
+            ondrop="handleDrop(event, 'summer')" onclick="document.getElementById('fileSummer').click()">
+            <input type="file" id="fileSummer" multiple accept="image/*" style="display:none;"
+              onchange="handleFilesUpload(this.files, 'summer')">
+            <div class="upload-icon">↑</div>
+            <p>Натисніть або перетягніть фото</p>
+            <small>Фото автоматично завантажаться</small>
+          </div>
+          <div class="admin-gallery-grid" id="galSummerGrid"></div>
+        </section>
+
+        <!-- VIDEOS MAIN TAB -->
+        <div id="videos-main" class="tab-pane">
+          
+          <div class="video-add-form">
+            <input type="text" id="videoYtUrlMain" placeholder="https://www.youtube.com/watch?v=...">
+            <button class="btn btn-primary" onclick="addVideoInline('videosMain')">Додати</button>
+          </div>
+          <div class="admin-gallery-grid" id="videosMainGrid"></div>
+        </div>
+
+        <!-- VIDEOS SUMMER TAB -->
+        <div id="videos-summer" class="tab-pane">
+          
+          <div class="video-add-form">
+            <input type="text" id="videoYtUrlSummer" placeholder="https://www.youtube.com/watch?v=...">
+            <button class="btn btn-primary" onclick="addVideoInline('videosSummer')">Додати</button>
+          </div>
+          <div class="admin-gallery-grid" id="videosSummerGrid"></div>
+        </div>
+
+        <!-- PRICING TAB -->
+        <section id="pricing" class="tab-pane">
+          <div class="section-header" style="justify-content: flex-end;">
+            <button class="btn btn-secondary" onclick="openPricingModal()">+ Додати абонемент</button>
+          </div>
+          <div class="table-container">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Назва (Badge)</th>
+                  <th>Ціна</th>
+                  <th>Популярний</th>
+                  <th>Дії</th>
+                </tr>
+              </thead>
+              <tbody id="pricingTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- MODALS -->
+
+  <!-- Video Modal removed as we now use inline form -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+
+  <!-- Trainer Modal -->
+  <div class="modal" id="trainerModal">
+    <div class="modal-header">
+      <h3 id="trainerModalTitle">Додати тренера</h3>
+      <button class="close-btn" onclick="closeModals()">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form id="trainerForm">
+        <input type="hidden" id="trainerId">
+        <div class="form-group">
+          <label>Ім'я</label>
+          <input type="text" id="trName" required>
+        </div>
+        <div class="form-group">
+          <label>Посада / Роль</label>
+          <input type="text" id="trRole" required>
+        </div>
+        <div class="form-group">
+          <label>Фото (Завантажити або вставити посилання)</label>
+          <div style="display: flex; gap: 10px;">
+            <input type="text" id="trPhoto" placeholder="/img/..." style="flex:1" required>
+            <input type="file" id="trPhotoFile" accept="image/*" style="display:none;"
+              onchange="uploadTrainerPhoto(this.files)">
+            <button type="button" class="btn btn-secondary" onclick="document.getElementById('trPhotoFile').click()"
+              style="padding: 0 1rem;">Завантажити</button>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Досвід роботи</label>
+          <input type="text" id="trExperience">
+        </div>
+        <div class="form-group">
+          <label>Спеціалізація</label>
+          <textarea id="trSpec" rows="4"></textarea>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Ціна персонального (₴)</label>
+            <input type="text" id="trPricePers">
+          </div>
+          <div class="form-group">
+            <label>Ціна групового (₴)</label>
+            <input type="text" id="trPriceGroup">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Instagram (напр. @username)</label>
+          <input type="text" id="trInsta">
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" onclick="closeModals()">Скасувати</button>
+          <button type="submit" class="btn btn-primary">Зберегти</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Schedule Modal -->
+  <div class="modal" id="scheduleModal">
+    <div class="modal-header">
+      <h3 id="scheduleModalTitle">Додати заняття</h3>
+      <button class="close-btn" onclick="closeModals()">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form id="scheduleForm">
+        <input type="hidden" id="schedType">
+        <input type="hidden" id="schedDay">
+        <input type="hidden" id="schedIndex">
+        <div class="form-group">
+          <label>Час</label>
+          <div style="display: flex; align-items: center; gap: 10px;">
+            <input type="number" id="schHour" placeholder="09" min="0" max="23" required
+              style="flex: 1; text-align: center; font-family: monospace; font-size: 1.1rem;">
+            <span style="font-weight: bold; font-size: 1.2rem; color: var(--text);">:</span>
+            <input type="number" id="schMinute" placeholder="00" min="0" max="59" required
+              style="flex: 1; text-align: center; font-family: monospace; font-size: 1.1rem;">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Тренер</label>
+          <select id="schTrainer" required></select>
+        </div>
+        <div class="form-group">
+          <label>Заняття</label>
+          <select id="schActivity" required onchange="updateActivityColor(this)">
+            <option value="fnk" class="sched-tag tag-fnk">Функціональні</option>
+            <option value="df" class="sched-tag tag-df">Дитячий фітнес</option>
+            <option value="lfk" class="sched-tag tag-lfk">ЛФК</option>
+            <option value="roz" class="sched-tag tag-roz">Розтяжка</option>
+          </select>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" onclick="closeModals()">Скасувати</button>
+          <button type="submit" class="btn btn-primary">Зберегти</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Gallery Modal -->
+  <div class="modal" id="galleryModal">
+    <div class="modal-header">
+      <h3 id="galleryModalTitle">Додати фото</h3>
+      <button class="close-btn" onclick="closeModals()">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form id="galleryForm">
+        <input type="hidden" id="galType">
+        <input type="hidden" id="galId">
+        <div class="form-group">
+          <label>URL зображення (напр. ./img/photo.webp)</label>
+          <input type="text" id="galSrc" required>
+        </div>
+        <div class="form-group">
+          <label>Категорія (gym, group, bar, sauna, reception)</label>
+          <input type="text" id="galCat" required>
+        </div>
+        <div class="form-group">
+          <label>Підпис / Alt</label>
+          <input type="text" id="galAlt">
+        </div>
+        <div class="form-group">
+          <label>Текст поверх (Label)</label>
+          <input type="text" id="galLabel">
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" onclick="closeModals()">Скасувати</button>
+          <button type="submit" class="btn btn-primary">Зберегти</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Pricing Modal -->
+  <div class="modal" id="pricingModal">
+    <div class="modal-header">
+      <h3 id="pricingModalTitle">Додати абонемент</h3>
+      <button class="close-btn" onclick="closeModals()">&times;</button>
+    </div>
+    <div class="modal-body">
+      <form id="pricingForm">
+        <input type="hidden" id="prId">
+        <div class="form-group">
+          <label>Назва (Badge)</label>
+          <input type="text" id="prBadge" required>
+        </div>
+        <div class="form-group">
+          <label>Ціна</label>
+          <input type="text" id="prAmount" required>
+        </div>
+        <div class="form-group">
+          <label>Особливості</label>
+          <textarea id="prFeatures" rows="4"></textarea>
+        </div>
+        <div class="form-group">
+          <label>Текст кнопки</label>
+          <input type="text" id="prBtnText" value="В Instagram">
+        </div>
+        <div class="form-group">
+          <label>Посилання кнопки</label>
+          <input type="text" id="prBtnHref" value="https://www.instagram.com/place_of_power.odesa/">
+        </div>
+        <div class="form-group" style="flex-direction: row; align-items: center; gap: 10px;">
+          <input type="checkbox" id="prPopular">
+          <label for="prPopular" style="margin: 0;">Популярний</label>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-outline" onclick="closeModals()">Скасувати</button>
+          <button type="submit" class="btn btn-primary">Зберегти</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="admin.js?v=7"></script>
+</body>
+
+</html>

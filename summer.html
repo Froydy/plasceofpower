@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Літній майданчик — МІСЦЕ СИЛИ</title>
+  <meta name="description"
+    content="МІСЦЕ СИЛИ — сучасний фітнес-клуб з груповими тренуваннями, досвідченими тренерами та зручним розкладом. Функціональні тренування, TRX, йога, бокс та інше." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Oswald:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=16" />
+
+  <link rel="preload" as="image" href="./img/hero_summer.webp" />
+</head>
+
+<body class="preload">
+  <!-- CURSOR GLOW -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo-wrap">
+        <a href="index.html" class="nav-logo">
+          <img src="./logo.png?v=3" alt="PLACE OF POWER" class="logo-img">
+        </a>
+      </div>
+      <div class="nav-actions" style="justify-content: flex-end;">
+        <a href="index.html" class="btn btn-glass" style="padding: 0.6rem 1.5rem; font-size: 0.9rem;">На головну</a>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <!-- SUMMER HERO -->
+  <section class="hero summer-hero" id="summer">
+    <div class="hero-bg">
+      <div class="hero-vignette"></div>
+      <div class="hero-glow"></div>
+      <img src="./img/hero_summer.webp" alt="Літній майданчик — тренування просто неба" class="hero-img"
+        id="summerHeroImg" / loading="lazy" decoding="async">
+      <div class="hero-overlay"
+        style="background: linear-gradient(135deg, rgba(8,11,20,0.7) 0%, rgba(180,100,0,0.15) 100%);"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge" id="summerBadge">Свіже повітря · Нова енергія</div>
+
+      <h1 class="hero-title" id="summerTitle">
+        <div class="title-line"><span class="hero-accent summer-accent" data-text="ЛІТНІЙ">ЛІТНІЙ</span></div>
+        <div class="title-line">МАЙДАНЧИК</div>
+      </h1>
+
+      <p class="hero-subtitle" id="summerSubtitle">
+        Тренування просто неба · Більше кисню · Особлива атмосфера
+      </p>
+
+      <div class="hero-actions" id="summerActions">
+        <a href="#schedule" class="btn btn-premium">Переглянути розклад <span class="btn-shine"></span></a>
+        <a href="index.html" class="btn btn-glass">На головну</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+
+  <!-- SCHEDULE -->
+  <section class="schedule" id="schedule">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Розклад</span>
+        <h2 class="section-title">Знайди свій час</h2>
+      </div>
+      <div class="schedule-legend reveal-up" style="animation-delay: 100ms; margin-bottom: 1rem;">
+        <div class="legend-item fnk">
+          <span class="legend-badge">ФНК</span>
+          <span class="legend-desc">Функціональне</span>
+        </div>
+        <div class="legend-item df">
+          <span class="legend-badge">ДФ</span>
+          <span class="legend-desc">Дитячий фітнес</span>
+        </div>
+      </div>
+      <div class="schedule-days reveal-up">
+        <button class="day-btn active" data-day="mon">Пн</button>
+        <button class="day-btn" data-day="tue">Вт</button>
+        <button class="day-btn" data-day="wed">Ср</button>
+        <button class="day-btn" data-day="thu">Чт</button>
+        <button class="day-btn" data-day="fri">Пт</button>
+        <button class="day-btn" data-day="sat">Сб</button>
+        <button class="day-btn" data-day="sun">Нд</button>
+      </div>
+      <div class="schedule-grid" id="scheduleGrid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Галерея</span>
+        <h2 class="section-title">Літній майданчик зсередини</h2>
+      </div>
+      <div class="gallery-slider-wrap">
+        <button class="gallery-arrow gallery-prev" id="inlineGalPrev">&#8249;</button>
+        <button class="gallery-arrow gallery-next" id="inlineGalNext">&#8250;</button>
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- filled by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO SECTION -->
+  <section class="videos" id="videos">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Відео</span>
+        <h2 class="section-title">Дивись як це було</h2>
+      </div>
+      <div class="video-slider reveal-up">
+        <div class="video-track" id="videoTrack">
+          <!-- VIDEOS -->
+          <div class="video-slide" data-video="cvAUODzxW_M">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/cvAUODzxW_M/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Функціональне тренування</p>
+          </div>
+          <div class="video-slide" data-video="5PS8cTnJziw">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/5PS8cTnJziw/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Літній майданчик</p>
+          </div>
+          <div class="video-slide" data-video="5AKCPl5nFCA">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/5AKCPl5nFCA/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Тренування просто неба</p>
+          </div>
+          <div class="video-slide" data-video="uVJMQ5B09N0">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/uVJMQ5B09N0/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Функціональні вправи</p>
+          </div>
+          <div class="video-slide" data-video="xjbwjUdPRk8">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/xjbwjUdPRk8/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Групові заняття</p>
+          </div>
+          <div class="video-slide" data-video="wRE1q9GpT5o">
+            <div class="video-thumb">
+              <img src="https://img.youtube.com/vi/wRE1q9GpT5o/hqdefault.jpg" alt="Відео тренування" / loading="lazy"
+                decoding="async">
+              <button class="play-btn" aria-label="Відтворити відео">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </button>
+            </div>
+            <p class="video-caption">Інтенсив</p>
+          </div>
+        </div>
+        <div class="video-controls">
+          <button class="vid-prev" id="vidPrev" aria-label="Попереднє відео">&#8592;</button>
+          <button class="vid-next" id="vidNext" aria-label="Наступне відео">&#8594;</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section class="contacts" id="contacts">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">Контакти</span>
+        <h2 class="section-title">Ми тут</h2>
+      </div>
+      <div class="contacts-grid">
+        <div class="contacts-info reveal-left">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Адреса</h4>
+              <p>м. Одеса, Люстдорфська дорога, 162 а</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Графік роботи</h4>
+              <p>Пн–Пт: 08:00 – 22:00</p>
+              <p>Сб: 08:00 – 19:00</p>
+              <p>Нд: 09:00 – 17:00</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Телефон</h4>
+              <a href="tel:+380991234567">+38 (099) 123-45-67</a>
+            </div>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.instagram.com/place_of_power.odesa/" target="_blank" rel="noopener" class="social-btn"
+              aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@placeofpower" target="_blank" rel="noopener" class="social-btn"
+              aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.26 6.26 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.27 8.27 0 004.84 1.55V6.79a4.85 4.85 0 01-1.07-.1z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="contacts-map reveal-right">
+          <div class="map-placeholder">
+            <iframe
+              src="https://maps.google.com/maps?q=Одеса,+Люстдорфська+дорога,+162+а&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="Карта розташування фітнес-клубу"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <a href="index.html">
+            <img src="logo.png?v=3" alt="PLACE OF POWER" class="logo-img">
+          </a>
+        </div>
+        <nav class="footer-nav">
+          <a href="#about">Про нас</a>
+          <a href="#schedule">Розклад</a>
+          <a href="#pricing">Абонементи</a>
+          <a href="#trainers">Тренери</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#contacts">Контакти</a>
+        </nav>
+        <p class="footer-copy">© 2024 PLACE OF POWER. MADE IN ODESSA 🇺🇦</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VIDEO PLAYER MODAL -->
+  <div class="lightbox-modal" id="videoModal">
+    <div class="lightbox-overlay" id="videoModalOverlay"></div>
+    <div class="lightbox-topbar" style="justify-content: flex-end;">
+      <button class="lightbox-close" id="videoModalClose" aria-label="Закрити">&times;</button>
+    </div>
+    <div class="lightbox-content" style="width: 90%; max-width: 1000px; margin: 0 auto; padding: 0;">
+      <div class="video-wrapper"
+        style="position: relative; padding-bottom: 56.25%; height: 0; width: 100%; overflow: hidden; border-radius: 12px; background: #000; box-shadow: 0 10px 40px rgba(0,0,0,0.5);">
+        <iframe id="youtubePlayer" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal">
+    <div class="lightbox-overlay" id="lightboxOverlay"></div>
+
+    <!-- Top bar: counter + close -->
+    <div class="lightbox-topbar">
+      <span class="lightbox-counter" id="lightboxCounter">1 / 1</span>
+      <button class="lightbox-close" id="lightboxClose" aria-label="Закрити">&times;</button>
+    </div>
+
+    <!-- Main image area -->
+    <div class="lightbox-content">
+      <button class="lightbox-arrow lightbox-prev" id="lightboxPrev">&#8249;</button>
+      <div class="lightbox-img-wrap">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="" class="lightbox-img"
+          id="lightboxImg" loading="lazy" decoding="async">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+      </div>
+      <button class="lightbox-arrow lightbox-next" id="lightboxNext">&#8250;</button>
+    </div>
+
+    <!-- Thumbnail filmstrip -->
+    <div class="lightbox-filmstrip" id="lightboxFilmstrip">
+      <div class="lightbox-filmstrip-track" id="lightboxFilmstripTrack"></div>
+    </div>
+  </div>
+
+  <!-- TRAINER MODAL -->
+  <div class="modal" id="trainerModal">
+    <div class="modal-overlay" id="trainerModalOverlay"></div>
+    <div class="modal-content trainer-modal-content">
+      <button class="modal-close" id="trainerModalClose">&times;</button>
+      <div class="modal-body" id="trainerModalBody">
+        <!-- JS will inject content here -->
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js?v=16" defer></script>
+
+</body>
+
+</html>

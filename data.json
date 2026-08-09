@@ -1,0 +1,1686 @@
+{
+  "scheduleMain": {
+    "mon": [
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "16:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Петренко О.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональні",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:30",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "tue": [
+      {
+        "time": "08:00",
+        "name": "ЛФК",
+        "trainer": "Благородова Л.",
+        "tag": "lfk",
+        "abbr": "ЛФК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Базаров О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:30",
+        "name": "Функціональні",
+        "trainer": "Подорожнюк М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "12:00",
+        "name": "Функціональні",
+        "trainer": "Подорожнюк М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "17:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Потєхін С.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:00",
+        "name": "Функціональні",
+        "trainer": "Обіходенко Н.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "wed": [
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "16:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Петренко О.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональні",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:30",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "thu": [
+      {
+        "time": "08:00",
+        "name": "ЛФК",
+        "trainer": "Благородова Л.",
+        "tag": "lfk",
+        "abbr": "ЛФК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Базаров О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:30",
+        "name": "Функціональні",
+        "trainer": "Подорожнюк М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "12:00",
+        "name": "Функціональні",
+        "trainer": "Подорожнюк М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "17:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Потєхін С.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:00",
+        "name": "Функціональні",
+        "trainer": "Обіходенко Н.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "fri": [
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "16:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Петренко О.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональні",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "19:30",
+        "name": "Функціональні",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "sat": [
+      {
+        "time": "08:00",
+        "name": "ЛФК",
+        "trainer": "Благородова Л.",
+        "tag": "lfk",
+        "abbr": "ЛФК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональні",
+        "trainer": "Обіходенко Н.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Потєхін С.",
+        "tag": "df",
+        "abbr": "ДФ"
+      }
+    ],
+    "sun": []
+  },
+  "scheduleSummer": {
+    "mon": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Подорожнюк М.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "tue": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "wed": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Подорожнюк М.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "thu": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Лефі К.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "17:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "fri": [
+      {
+        "time": "08:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Дитячий фітнес",
+        "trainer": "Подорожнюк М.",
+        "tag": "df",
+        "abbr": "ДФ"
+      },
+      {
+        "time": "18:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "sat": [
+      {
+        "time": "09:00",
+        "name": "Функціональне",
+        "trainer": "Мельніченко О.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      },
+      {
+        "time": "10:00",
+        "name": "Функціональне",
+        "trainer": "Ніколенко М.",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ],
+    "sun": [
+      {
+        "time": "11:00",
+        "name": "Функціональне",
+        "trainer": "Мельник",
+        "tag": "fnk",
+        "abbr": "ФНК"
+      }
+    ]
+  },
+  "trainers": {
+    "aleksandr": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Мельніченко Олександр",
+      "role": "Засновник, Старший тренер",
+      "experience": "25 років",
+      "specialization": "Один з найдосвідченіших фітнес тренерів України. Сертифікований тренер тренажерного залу ,групових програм , TRX і функціонального тренінгу. Провідний фітнес коуч України з викладання семінарів «Тренажерний зал», «Функціональний тренінг», «TRX». Розробник авторських методик з функціонального тренінгу. Олександр вклав весь свій колосальний досвід у створення ідеального тренувального простору",
+      "pricePersonal": "1200",
+      "priceGroup": "500",
+      "images": [
+        "./img/trainer-1767566979760.webp",
+        "./img/trainer-1767685335204.webp",
+        "./img/trainer-1768142155264.webp"
+      ],
+      "instagram": "@melnichenko_aleksandr_official",
+      "imagePosition": "center 35%"
+    },
+    "kateryna": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Лефі Катерина",
+      "role": "Тренер",
+      "experience": "9 років",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм, TRX і функціонального тренінгу",
+      "pricePersonal": "800",
+      "priceGroup": "400",
+      "images": [
+        "./img/imgi_8_5.webp"
+      ],
+      "instagram": "@kate.sport.fitness",
+      "imagePosition": "center 17%"
+    },
+    "marina": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Подорожнюк Марина",
+      "role": "Тренер",
+      "experience": "5 років",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм , TRX і функціонального тренінгу Досвід роботи. Освіта: Вища профільна освіта.ПНПУ ім.Ушинського. Спеціальність — фізична культура та спорт",
+      "pricePersonal": "1000",
+      "priceGroup": "450",
+      "images": [
+        "./img/imgi_9_6.webp"
+      ],
+      "instagram": "@marina_zv2104",
+      "imagePosition": "center 20%"
+    },
+    "mariia": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Ніколенко Марія",
+      "role": "Тренер",
+      "experience": "7 років",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм, TRX і функціонального тренінгу",
+      "pricePersonal": "700",
+      "priceGroup": "350",
+      "images": [
+        "./img/imgi_10_7.webp"
+      ],
+      "instagram": "@mariia.nikolenko",
+      "imagePosition": "center 24%"
+    },
+    "liudmyla": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Білоградова Людмила",
+      "role": "Тренер",
+      "experience": "16 років",
+      "specialization": "Спеціалізація:Тренер реабілітолог, ерготерапевт, інструктор ЛФК, кінезіолог. Освіта: Херсонський базовий медичний коледж. Заклад вищої освіти «Відкритий міжнародний університет розвитку людини «Україна»",
+      "pricePersonal": "1000",
+      "priceGroup": "400",
+      "images": [
+        "./img/imgi_11_8.webp"
+      ],
+      "instagram": "@white.Luda",
+      "imagePosition": "center 20%"
+    },
+    "oleksandr-p": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Петренко Олександр",
+      "role": "Тренер",
+      "experience": "4 роки",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм, TRX і функціонального тренінгу . Дитячий фітнес",
+      "pricePersonal": "700",
+      "priceGroup": "200",
+      "images": [
+        "./img/imgi_12_10.webp"
+      ],
+      "instagram": "@aleksandr_duh",
+      "imagePosition": "center 25%"
+    },
+    "sergiy": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Потєхін Сергій",
+      "role": "Тренер",
+      "experience": "1 рік",
+      "specialization": "Сертифікований тренер з TRX, групових програм та функціонального тренінгу. Тренер 2 категорії з боксу. Дитячий фітнес. Освіта: ПНПУ ім.Ушинського. Фізична культура і спорт",
+      "pricePersonal": "600",
+      "priceGroup": "200",
+      "images": [
+        "./img/imgi_13_trainer-1767618442223.webp"
+      ],
+      "instagram": "@sergeyp.07",
+      "imagePosition": "center 10%"
+    },
+    "nelia": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Обіходенко Неля",
+      "role": "Тренер",
+      "experience": "15 років",
+      "specialization": "Сертифікований тренер тренажерного залу та групових програм, TRX і функціонального тренінгу. Освіта: університет їм.К.Д.Ушинського (Викладач візичного виховання) Переможець європейських турнірів у категорії MASTERS ITALIAN BOX BATTLE, EUROPEAN MASTERS THROWDOWN, срібний призер BERLIN THROWDOWN",
+      "pricePersonal": "1000",
+      "priceGroup": "400",
+      "images": [
+        "./img/imgi_14_trainer-1767684509111.webp"
+      ],
+      "instagram": "@nelia_obikhodenko",
+      "imagePosition": "center 20%"
+    },
+    "amaliia": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Абдул Амалія",
+      "role": "Тренер",
+      "experience": "2 роки",
+      "specialization": "Сертифікований тренер тренажерного залу ,TRX і функціонального тренінгу",
+      "pricePersonal": "700",
+      "images": [
+        "./img/imgi_15_trainer-1767689798836.webp"
+      ],
+      "instagram": "@amaliia_a09",
+      "imagePosition": "center 10%"
+    },
+    "diana": {
+      "badge": "PLACE OF POWER EXPERT",
+      "name": "Боговіна Діана",
+      "role": "Тренер",
+      "experience": "4 роки",
+      "specialization": "Сертифікований тренер тренажерного залу та функціонального тренінгу",
+      "pricePersonal": "700",
+      "images": [
+        "./img/imgi_16_trainer-1781703445319.webp"
+      ],
+      "instagram": "@fit.dina.od_",
+      "imagePosition": "center 5%"
+    }
+  },
+  "galleryMain": [
+    {
+      "id": "mskxw3nszvr7g0yiwul",
+      "cat": "gym",
+      "src": "./img/IMG_2765.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nta9jfa03qhmw",
+      "cat": "gym",
+      "src": "./img/IMG_2766.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3ntpjn69rlvl1m",
+      "cat": "gym",
+      "src": "./img/IMG_2767.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nu6n2qmmu0e5r",
+      "cat": "gym",
+      "src": "./img/IMG_2768.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nuw9rohnq4ldi",
+      "cat": "gym",
+      "src": "./img/IMG_2769.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nui6gzio7zbe",
+      "cat": "gym",
+      "src": "./img/IMG_2770.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nuwkhudfgapvc",
+      "cat": "gym",
+      "src": "./img/IMG_2771.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nud991gemomus",
+      "cat": "gym",
+      "src": "./img/IMG_2772.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nu4ongubso9sp",
+      "cat": "gym",
+      "src": "./img/IMG_2773.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nvq2qpxvv0izp",
+      "cat": "gym",
+      "src": "./img/IMG_2774.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nv60yd9o2woia",
+      "cat": "gym",
+      "src": "./img/IMG_2775.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nvg8qs412yvqe",
+      "cat": "gym",
+      "src": "./img/IMG_2776.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nv36uwydcv0hi",
+      "cat": "gym",
+      "src": "./img/IMG_2777.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nv9g3xrzfv0oa",
+      "cat": "gym",
+      "src": "./img/IMG_2778.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nwpvt18esc5h",
+      "cat": "gym",
+      "src": "./img/IMG_2779.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nw0nolf1s5i559",
+      "cat": "gym",
+      "src": "./img/IMG_2780.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nwor3ir3oox0n",
+      "cat": "gym",
+      "src": "./img/IMG_2781.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nwd8v411x10a8",
+      "cat": "gym",
+      "src": "./img/IMG_2782.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nwu5x7618c01o",
+      "cat": "gym",
+      "src": "./img/IMG_2783.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nwvom1ciyzbl",
+      "cat": "gym",
+      "src": "./img/IMG_2784.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nx4o9usdud94e",
+      "cat": "gym",
+      "src": "./img/IMG_2785.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nxhlnhz53o2aq",
+      "cat": "gym",
+      "src": "./img/IMG_2786.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nx5xv6pfxkx4c",
+      "cat": "gym",
+      "src": "./img/IMG_2787.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nxuuu8nmcfkin",
+      "cat": "gym",
+      "src": "./img/IMG_2788.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nxxa1c10j6yko",
+      "cat": "gym",
+      "src": "./img/IMG_2789.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nxar13twak03",
+      "cat": "gym",
+      "src": "./img/IMG_2790.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nxqc7rnlir0q",
+      "cat": "gym",
+      "src": "./img/IMG_2791.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nxqkqfceihx9",
+      "cat": "gym",
+      "src": "./img/IMG_2792.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nyg1al50bht18",
+      "cat": "gym",
+      "src": "./img/IMG_2793.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nyvmhnssu4f0s",
+      "cat": "gym",
+      "src": "./img/IMG_2794.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3ny0ysekfz4io5e",
+      "cat": "gym",
+      "src": "./img/IMG_2795.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3ny6ru2l6ew8vk",
+      "cat": "gym",
+      "src": "./img/IMG_2796.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nyrzr8nlkk0ak",
+      "cat": "gym",
+      "src": "./img/IMG_2797.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nyp108vrtihsi",
+      "cat": "gym",
+      "src": "./img/IMG_2798.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nzd2xp7qnvi5",
+      "cat": "gym",
+      "src": "./img/IMG_2799.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nzc8q6rqrs1tc",
+      "cat": "gym",
+      "src": "./img/IMG_2800.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nzefzkd6g7psa",
+      "cat": "gym",
+      "src": "./img/IMG_2801.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nzcivhjdcnu39",
+      "cat": "gym",
+      "src": "./img/IMG_2802.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3nznggui3j02f",
+      "cat": "gym",
+      "src": "./img/IMG_2803.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o0jz5uwqq5pqh",
+      "cat": "gym",
+      "src": "./img/IMG_2804.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o0f3mda2dkkm4",
+      "cat": "gym",
+      "src": "./img/IMG_2805.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o0ycp7j74qen",
+      "cat": "gym",
+      "src": "./img/IMG_2806.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o01hmbhtb7uqg",
+      "cat": "gym",
+      "src": "./img/IMG_2807.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o02505cj5u9p3",
+      "cat": "gym",
+      "src": "./img/IMG_2808.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o0e1zpavyf7qb",
+      "cat": "gym",
+      "src": "./img/IMG_2809.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o0vn6bocbz91",
+      "cat": "gym",
+      "src": "./img/IMG_2810.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o1jcyss94ni5",
+      "cat": "gym",
+      "src": "./img/IMG_2811.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o1ihmcxw6cpu",
+      "cat": "gym",
+      "src": "./img/IMG_2812.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o1xlkv96tahg",
+      "cat": "gym",
+      "src": "./img/IMG_2813.webp",
+      "alt": "Зал",
+      "label": "Зал"
+    },
+    {
+      "id": "mskxw3o1fw9vj5gjx8u",
+      "cat": "group",
+      "src": "./img/IMG_2814.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o1ws81uxjzoja",
+      "cat": "group",
+      "src": "./img/IMG_2815.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o1hvxsfzap3hi",
+      "cat": "group",
+      "src": "./img/IMG_2816.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o25gdkl61lzl",
+      "cat": "group",
+      "src": "./img/IMG_2817.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o2za3auu2msjg",
+      "cat": "group",
+      "src": "./img/IMG_2818.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o2ks0onvd4bm",
+      "cat": "group",
+      "src": "./img/IMG_2819.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o5oz0x3m7bzp",
+      "cat": "group",
+      "src": "./img/IMG_2820.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o5bgwifxrx2hr",
+      "cat": "group",
+      "src": "./img/IMG_2821.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o5yuaq9f5mlj",
+      "cat": "group",
+      "src": "./img/IMG_2822.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o5epakn851urg",
+      "cat": "group",
+      "src": "./img/IMG_2823.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o5psvyta37zo",
+      "cat": "group",
+      "src": "./img/IMG_2824.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o5qp9pjywbz3",
+      "cat": "group",
+      "src": "./img/IMG_2825.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o5l4ide95cb0o",
+      "cat": "group",
+      "src": "./img/IMG_2826.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o6khh24ra3mo",
+      "cat": "group",
+      "src": "./img/IMG_2827.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o67tvjnwuraib",
+      "cat": "group",
+      "src": "./img/IMG_2828.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o6r4ombrs9t6o",
+      "cat": "group",
+      "src": "./img/IMG_2829.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o6urkb6ywfe6",
+      "cat": "group",
+      "src": "./img/IMG_2830.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o6k31v0s01wfm",
+      "cat": "group",
+      "src": "./img/IMG_2831.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o68phyj6r301w",
+      "cat": "group",
+      "src": "./img/IMG_2832.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o7yrnl8e7f93n",
+      "cat": "group",
+      "src": "./img/IMG_2833.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o7em2tpw315xw",
+      "cat": "group",
+      "src": "./img/IMG_2834.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o7wo3lmsboky",
+      "cat": "group",
+      "src": "./img/IMG_2835.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o75w7oq83izfk",
+      "cat": "group",
+      "src": "./img/IMG_2836.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o71e69aoy6tu3",
+      "cat": "group",
+      "src": "./img/IMG_2837.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o7n67jowe0d2",
+      "cat": "group",
+      "src": "./img/IMG_2838.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o8k6ife1kfh3",
+      "cat": "group",
+      "src": "./img/IMG_2839.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o87katuqctde5",
+      "cat": "group",
+      "src": "./img/IMG_2840.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o8my8nk4ffx3l",
+      "cat": "group",
+      "src": "./img/IMG_2841.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o87z7rrn01jx4",
+      "cat": "group",
+      "src": "./img/IMG_2842.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o9xayq1xoshb",
+      "cat": "group",
+      "src": "./img/IMG_2843.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o91ke506x4yn7",
+      "cat": "group",
+      "src": "./img/IMG_2844.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o98iros8sw5dw",
+      "cat": "group",
+      "src": "./img/IMG_2845.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o9pax10meit6m",
+      "cat": "group",
+      "src": "./img/IMG_2846.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o94ih8fq521fd",
+      "cat": "group",
+      "src": "./img/IMG_2847.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3o9zkyxptyv28j",
+      "cat": "group",
+      "src": "./img/IMG_2848.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3oahc4xncw5gw6",
+      "cat": "group",
+      "src": "./img/IMG_2849.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3oallm7hmgq6ah",
+      "cat": "group",
+      "src": "./img/IMG_2850.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3oabrh7jqvycka",
+      "cat": "group",
+      "src": "./img/IMG_2851.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3oampf5xjfslbi",
+      "cat": "group",
+      "src": "./img/IMG_2852.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3oalxmf3gmngaa",
+      "cat": "group",
+      "src": "./img/IMG_2853.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3oahmyqlotmdj9",
+      "cat": "group",
+      "src": "./img/IMG_2854.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3oa0uf9natzu3y",
+      "cat": "group",
+      "src": "./img/IMG_2855.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3ob6hx1la2t7e9",
+      "cat": "group",
+      "src": "./img/IMG_2856.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3obhlerjfzp5eu",
+      "cat": "group",
+      "src": "./img/IMG_2857.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3obiip4al1nkdc",
+      "cat": "group",
+      "src": "./img/IMG_2858.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3obo154gvsjfw",
+      "cat": "group",
+      "src": "./img/IMG_2859.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3ob9kg5z5flkwg",
+      "cat": "group",
+      "src": "./img/IMG_2860.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3ob6njmp96ad3",
+      "cat": "group",
+      "src": "./img/IMG_2861.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3obuqm842d8yo",
+      "cat": "group",
+      "src": "./img/IMG_2862.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3obtnzmca4jdja",
+      "cat": "group",
+      "src": "./img/IMG_2863.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3ocnvmd9bz6j3r",
+      "cat": "group",
+      "src": "./img/IMG_2864.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3ocqgvqt5klgop",
+      "cat": "group",
+      "src": "./img/IMG_2865.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3oc0nzwagvpyt2",
+      "cat": "group",
+      "src": "./img/IMG_2866.webp",
+      "alt": "Групові тренування",
+      "label": "Групові тренування"
+    },
+    {
+      "id": "mskxw3oczkl1iq6ljtb",
+      "cat": "bar",
+      "src": "./img/IMG_2867.webp",
+      "alt": "Бар",
+      "label": "Бар"
+    },
+    {
+      "id": "mskxw3ocpyif1wfhx4g",
+      "cat": "bar",
+      "src": "./img/IMG_2868.webp",
+      "alt": "Бар",
+      "label": "Бар"
+    },
+    {
+      "id": "mskxw3ocdwd283cpiu9",
+      "cat": "bar",
+      "src": "./img/IMG_2869.webp",
+      "alt": "Бар",
+      "label": "Бар"
+    },
+    {
+      "id": "mskxw3ocqehkmqpltj9",
+      "cat": "sauna",
+      "src": "./img/IMG_2870.webp",
+      "alt": "Солярій",
+      "label": "Солярій"
+    },
+    {
+      "id": "mskxw3oc0o4m1ii241cn",
+      "cat": "sauna",
+      "src": "./img/IMG_2871.webp",
+      "alt": "Солярій",
+      "label": "Солярій"
+    },
+    {
+      "id": "mskxw3odddn3ejuf6a",
+      "cat": "sauna",
+      "src": "./img/IMG_2872.webp",
+      "alt": "Солярій",
+      "label": "Солярій"
+    },
+    {
+      "id": "mskxw3odmz48tdemayi",
+      "cat": "sauna",
+      "src": "./img/IMG_2873.webp",
+      "alt": "Солярій",
+      "label": "Солярій"
+    },
+    {
+      "id": "mskxw3oei6v3qbelkkg",
+      "cat": "sauna",
+      "src": "./img/IMG_2874.webp",
+      "alt": "Солярій",
+      "label": "Солярій"
+    },
+    {
+      "id": "mskxw3oe570v6m2at3s",
+      "cat": "sauna",
+      "src": "./img/IMG_2875.webp",
+      "alt": "Солярій",
+      "label": "Солярій"
+    },
+    {
+      "id": "mskxw3oe4309mnf99gw",
+      "cat": "reception",
+      "src": "./img/IMG_2876.webp",
+      "alt": "Рецепція",
+      "label": "Рецепція"
+    }
+  ],
+  "gallerySummer": [
+    {
+      "id": "mskxw3pq0q1jwyjz7pyr",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2573.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pr0yuzs4kelozh",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2578.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3prx98c0iv941r",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2609.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3prg39iuhm3eyt",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2680.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3prt0ouiku2pr",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2683.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3prkm6130kz5xh",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2690.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3prybtwdp5qr6o",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2729.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3prlt5xamyn2zs",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2778.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3psyxnrh4kmscp",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2796.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3psichemfrw4r",
+      "cat": "gym",
+      "src": "./img/summer/LAZ_2941.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pstkgx3ieot68",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2877.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pss4qs9x9c0g",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2878.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3ptzhu8fj14ozg",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2879.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pt22cj88jqpng",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2880.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pudet7oamnuco",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2881.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3puibmyrywta2",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2882.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pumt57znif6z",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2883.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pukbm7rhtxhb",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2884.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3puh3689vyyojo",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2885.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pve4eqgszpz1v",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2886.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pvljz05x5p1ar",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2887.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pv1it640gamat",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2888.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pvdkxrhfjnmzf",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2889.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pvitxiql02ce",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2890.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pvnzcfu7kpk5k",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2891.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pv9k0fxqtxae",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2892.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pwanj8r0kg65",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2893.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3px9c0y1c76wl",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2894.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3pym5cbtbglsum",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2895.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    },
+    {
+      "id": "mskxw3py16vznr3z3aki",
+      "cat": "gym",
+      "src": "./img/summer/IMG_2896.webp",
+      "alt": "Літній майданчик",
+      "label": "Літній майданчик"
+    }
+  ],
+  "pricing": [
+    {
+      "id": "mskxw3mgi2pia2yo6xe",
+      "badge": "START",
+      "amount": "1 500",
+      "curr": "₴",
+      "features": [
+        "Абонемент на 1 місяць"
+      ],
+      "btnText": "В instagram",
+      "btnHref": "https://www.instagram.com/place_of_power.odesa/",
+      "isPopular": false,
+      "delay": 0
+    },
+    {
+      "id": "mskxw3mo46bb6nv9iab",
+      "badge": "DYNAMICS",
+      "amount": "3 370",
+      "curr": "₴",
+      "features": [
+        "Абонемент на 3 місяці"
+      ],
+      "btnText": "В instagram",
+      "btnHref": "https://www.instagram.com/place_of_power.odesa/",
+      "isPopular": true,
+      "delay": "120"
+    },
+    {
+      "id": "mskxw3mtyy9sxjo5z1",
+      "badge": "PROGRESS",
+      "amount": "5 680",
+      "curr": "₴",
+      "features": [
+        "Абонемент на 6 місяців"
+      ],
+      "btnText": "В instagram",
+      "btnHref": "https://www.instagram.com/place_of_power.odesa/",
+      "isPopular": false,
+      "delay": "240"
+    },
+    {
+      "id": "mskxw3n181yqmeicbm4",
+      "badge": "MAXIMUM",
+      "amount": "9 640",
+      "curr": "₴",
+      "features": [
+        "Абонемент на 12 місяців"
+      ],
+      "btnText": "В instagram",
+      "btnHref": "https://www.instagram.com/place_of_power.odesa/",
+      "isPopular": false,
+      "delay": "360"
+    }
+  ],
+  "videosMain": [
+    {
+      "id": "v1",
+      "videoId": "8WmyDGAREog",
+      "caption": "Функціональне тренування"
+    },
+    {
+      "id": "v2",
+      "videoId": "IVa0wVmSX3U",
+      "caption": "Силове тренування"
+    },
+    {
+      "id": "v3",
+      "videoId": "iEakvDkwdYU",
+      "caption": "Інтенсивний HIIT"
+    },
+    {
+      "id": "v4",
+      "videoId": "tHJfxUKCyLY",
+      "caption": "TRX та розтяжка"
+    },
+    {
+      "id": "v5",
+      "videoId": "1vYokk6fbO4",
+      "caption": "Тренування з гантелями"
+    },
+    {
+      "id": "v6",
+      "videoId": "Qc9QR-D-fOE",
+      "caption": "Кардіо тренування"
+    },
+    {
+      "id": "v7",
+      "videoId": "noamrxCsYlE",
+      "caption": "Кругове тренування"
+    },
+    {
+      "id": "v8",
+      "videoId": "h8nX4MCIPUI",
+      "caption": "Групові заняття"
+    },
+    {
+      "id": "v9",
+      "videoId": "c0UZVVVyv3Y",
+      "caption": "Техніка виконання"
+    },
+    {
+      "id": "v10",
+      "videoId": "Q0a_88If4hA",
+      "caption": "Вправи на прес"
+    },
+    {
+      "id": "v11",
+      "videoId": "Mp1wjHt-KhM",
+      "caption": "Функціональні вправи"
+    },
+    {
+      "id": "v12",
+      "videoId": "rHMAeBy7qpI",
+      "caption": "Тренування з вагою"
+    },
+    {
+      "id": "v16",
+      "videoId": "vVTV8TIxATU",
+      "caption": "Кроссфіт"
+    },
+    {
+      "id": "v17",
+      "videoId": "2JkxnFnvacQ",
+      "caption": "Тренування з гантелями"
+    },
+    {
+      "id": "v20",
+      "videoId": "21lSLnSjBc8",
+      "caption": "Кардіо"
+    }
+  ],
+  "videosSummer": [
+    {
+      "id": "sv1",
+      "videoId": "cvAUODzxW_M",
+      "caption": "Функціональне тренування"
+    },
+    {
+      "id": "sv2",
+      "videoId": "5PS8cTnJziw",
+      "caption": "Літній майданчик"
+    },
+    {
+      "id": "sv3",
+      "videoId": "5AKCPl5nFCA",
+      "caption": "Тренування просто неба"
+    },
+    {
+      "id": "sv4",
+      "videoId": "uVJMQ5B09N0",
+      "caption": "Функціональні вправи"
+    },
+    {
+      "id": "sv5",
+      "videoId": "xjbwjUdPRk8",
+      "caption": "Групові заняття"
+    },
+    {
+      "id": "sv6",
+      "videoId": "wRE1q9GpT5o",
+      "caption": "Інтенсив"
+    }
+  ]
+}
